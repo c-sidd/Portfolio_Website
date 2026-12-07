@@ -1,103 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About | Chandrachud Siddharth</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Chandrachud Siddharth, a computer science undergraduate building applied AI and Python backend projects. Explore selected code, open-source experience, and AWS certifications.">
+  <title>Chandrachud Siddharth | Applied AI &amp; Python</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="wordmark" href="#top" aria-label="Chandrachud Siddharth, home"><span class="monogram" aria-hidden="true">CS</span><span>Chandrachud<br>Siddharth</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-<body>
-    <div class="portfolio">
-        <aside class="sidebar">
-            <div class="profile-img">
-                <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" alt="Profile">
-            </div>
-            <div class="name">Chandrachud Siddharth</div>
-            <div class="role">Web Developer</div>
-            <br>
-            <div class="social-links">
-                <div><a href="https://github.com/chandrachudsiddharth" target="_blank">
-                        <img src="assets/images/github.png" alt="GitHub" width="30">
-                    </a></div>
-                <div><a href="https://www.linkedin.com/in/chandrachud-siddharth-634b621ba/" target="_blank"><img
-                            src="assets/images/linkedin.png" alt="LinkedIn" width="30"></a></div>
-                <div><a href="https://twitter.com/ChandrachudS" target="_blank"><img src="assets/images/twitter.png"
-                            alt="Twitter" width="30"></a></div>
-                <div><a href="https://www.instagram.com/chandrachudsiddharth/" target="_blank"><img
-                            src="assets/images/reddit.png" alt="Instagram" width="30"></a></div>
-            </div>
-            <div class="info">
-                <div class="info-item"><span>📧</span><a href="mailto:chandrachudsiddharth@gmail.com">
-                        chandrachudsiddharth@gmail.com
-                    </a>
-                </div>
-                <div class="info-item"><span>📞</span> +91 96087601009</div>
-                <div class="info-item"><span>🎂</span> December 15, 2005</div>
-                <div class="info-item"><span>📍</span> India</div>
-            </div>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Seeking AI engineering internships</p>
+        <h1 id="hero-title">I build the systems<br class="desktop-break"> around <em>AI.</em></h1>
+        <p class="lede">I’m Chandrachud, a computer science student at ABES Engineering College. I build Python backends and experiment with how to make model outputs useful, testable, and easier to debug.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/c-sidd">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside class="workflow" aria-labelledby="workflow-title">
+        <div class="workflow-head"><span>ENGINEERING NOTES</span><span aria-hidden="true">SYS / 01</span></div>
+        <div class="workflow-body">
+          <h2 id="workflow-title">How I build</h2>
+          <ol class="workflow-steps">
+            <li><span class="step-no" aria-hidden="true">01</span><div><strong>Start with the input</strong><span>Define what the system can rely on.</span></div></li>
+            <li><span class="step-no" aria-hidden="true">02</span><div><strong>Make the workflow observable</strong><span>Separate the API, state, and model calls.</span></div></li>
+            <li><span class="step-no" aria-hidden="true">03</span><div><strong>Look for failure cases</strong><span>Test what happens when the happy path breaks.</span></div></li>
+          </ol>
+        </div>
+      </aside>
+    </section>
+
+    <section class="shell section" id="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <div><p class="eyebrow">01 / Portfolio</p><h2 id="work-title">Selected work</h2></div>
+        <p>Three public repositories that show different parts of how I build.</p>
+      </header>
+
+      <div class="projects">
+        <article class="project">
+          <p class="project-type"><span>01</span> LLM application</p>
+          <h3>AI Interview Agent</h3>
+          <p>A hackathon prototype that chooses questions from a candidate’s progress, keeps track of the conversation, and produces structured feedback. Includes an offline mock mode and API test scripts.</p>
+          <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>LLM APIs</li></ul>
+          <a class="project-link" href="https://github.com/c-sidd/The-Interview-Agent">View code <span class="sr-only">for AI Interview Agent</span><span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project">
+          <p class="project-type"><span>02</span> Backend systems</p>
+          <h3>Conflux</h3>
+          <p>A unified file explorer for multiple Google Drive accounts. The FastAPI backend is paired with Redis and Celery for background metadata sync.</p>
+          <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li></ul>
+          <a class="project-link" href="https://github.com/c-sidd/Conflux">View code <span class="sr-only">for Conflux</span><span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project">
+          <p class="project-type"><span>03</span> Machine learning</p>
+          <h3>News Text Classifier</h3>
+          <p>A TF-IDF classification pipeline that uses precision, recall, F1, and confusion matrices to inspect errors. It demonstrates text classification rather than independent fact-checking.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>NLP</li></ul>
+          <a class="project-link" href="https://github.com/c-sidd/Fake_News_Detection_Using_NLP">View code <span class="sr-only">for News Text Classifier</span><span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <aside class="lab" id="lab" aria-labelledby="lab-title">
+        <div><p class="eyebrow">Build plans</p><h3 id="lab-title">On the workbench</h3></div>
+        <ul><li><strong>Hybrid RAG:</strong> Compare vector-only and hybrid retrieval with page citations.</li><li><strong>Text-to-SQL:</strong> Explore Qwen3-8B fine-tuning and vLLM serving benchmarks.</li></ul>
+      </aside>
+    </section>
+
+    <section class="shell section" id="about" aria-labelledby="about-title">
+      <header class="section-head">
+        <div><p class="eyebrow">02 / Background</p><h2 id="about-title">About me</h2></div>
+        <p>Based in Ghaziabad, India. B.Tech in Computer Science and Engineering, expected 2028.</p>
+      </header>
+      <div class="background-grid">
+        <div class="experience">
+          <article class="role"><p class="eyebrow">Sep 2026 – present</p><h3>Technical Lead</h3><p class="org">AWS Student Builder Group, ABES</p><p>Mentor 150+ peers on AWS and help organize technical events, including a talk with an AWS Golden Jacket recipient.</p></article>
+          <article class="role"><p class="eyebrow">Jan – Mar 2026</p><h3>Campus Lead &amp; Global Contributor</h3><p class="org">Open Source Connect Global</p><p>Guided 28 students through Git and GitHub workflows and managed 3 pull requests.</p></article>
+          <article class="role"><p class="eyebrow">Aug – Sep 2025</p><h3>Open Source Contributor</h3><p class="org">GirlScript Summer of Code</p><p>Submitted 1 pull request and collaborated on issues and code reviews.</p></article>
+        </div>
+        <aside class="credentials" aria-labelledby="cert-title">
+          <h3 id="cert-title">AWS certifications</h3>
+          <ul>
+            <li><strong>AWS Certified AI Practitioner</strong><span>Sep 2026</span></li>
+            <li><strong>AWS Certified Cloud Practitioner</strong><span>Nov 2026</span></li>
+          </ul>
+          <h3>Tools I work with</h3>
+          <p>Python, FastAPI, PostgreSQL, Docker, Git, and scikit-learn.</p>
         </aside>
-        <main class="content">
-            <nav>
-                <a href="index.html" class="active">About</a>
-                <a href="resume.html">Resume</a>
-                <a href="projects.html">Projects</a>
-                <a href="blog.html">Blog</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-            <section>
-                <h2 class="section-title">About Me</h2>
-                <p>Hello! I’m Chandrachud Siddharth, a Computer Science student
-                    and an aspiring Full Stack Developer
-                    with a strong
-                    interest in building scalable, responsive, and user-friendly
-                    web applications.
-                    I’m currently enhancing my skills in React, Django, and
-                    DevOps, focusing on writing clean, efficient
-                    code and learning modern development practices.
-                    I enjoy solving real-world problems through technology,
-                    constantly improving my technical abilities,
-                    and exploring new tools that help me grow as a professional
-                    developer.
-                </p>
-            </section>
-            <section>
-                <h2 class="section-title">What I'm Doing</h2>
-                <div class="services">
-                    <div class="service-box">
-                        <h3>Web Design</h3>
-                        <p>Modern, responsive, and aesthetic website layouts</p>
-                    </div>
-                    <div class="service-box">
-                        <h3> Web Development</h3>
-                        <p>Building robust websites with performance in mind</p>
-                    </div>
-                    <div class="service-box">
-                        <h3>Full Stack Projects</h3>
-                        <p>Designing and building hybrid apps using web tech</p>
-                    </div>
-                    <div class="service-box">
-                        <h3>Cloud</h3>
-                        <p>Hosting web apps on cloud platforms for reliable and
-                            efficient delivery.</p>
-                    </div>
-                    <div class="service-box">
-                        <h3>Competitive Programming</h3>
-                        <p>Participating in contests on platforms like
-                            Codeforces, LeetCode, and CodeChef to enhance
-                            problem-solving speed and efficiency</p>
-                    </div>
-                    <div class="service-box">
-                        <h3>Open Source Contribution</h3>
-                        <p>Actively contributing to open-source projects like
-                            GSSOC</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-    </div>
-    <script src="script.js"></script>
-</body>
+      </div>
+    </section>
 
+    <section class="shell contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div><p class="eyebrow">03 / Contact</p><h2 id="contact-title">Let’s talk.</h2><p>Open to AI engineering internships and conversations about applied AI, backend systems, and open source.</p></div>
+        <div class="actions">
+          <a class="button primary" href="mailto:chandrachudsiddharth@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://in.linkedin.com/in/chandrachud-siddharth">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>Chandrachud Siddharth</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
 </html>
