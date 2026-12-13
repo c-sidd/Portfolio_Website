@@ -1,0 +1,40 @@
+.projects-page .header{height:95px}
+.project-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:65px;min-height:calc(100vh - 170px)}
+.project-sidebar{border-right:1px solid var(--line);padding:42px 30px 50px 0;position:sticky;top:0;align-self:start;min-height:640px}
+.home-link{font-size:1rem;color:#c5c6bd;display:block;margin-bottom:50px}
+.project-sidebar>.eyebrow{margin-bottom:18px}
+.project-navigation{display:grid;gap:8px}
+.project-navigation a{display:block;padding:13px 14px;border:1px solid transparent;border-radius:3px;color:#97998e;line-height:1.4}
+.project-navigation a span{font-size:1.0625rem;display:block}
+.project-navigation a small{font-size:.875rem;display:block;color:#6f7365;margin-top:5px}
+.project-navigation a:hover{background:#12130f;color:#fff}
+.project-navigation a[aria-current]{background:#171a13;border-color:#343a2b;color:#e5e9db}
+.project-navigation a[aria-current] small{color:#a1aa90}
+.sidebar-contact{display:block;font-size:.875rem;color:#7e8375;border-top:1px solid var(--line);padding-top:23px;margin-top:40px}
+.project-content{padding:50px 0 65px;min-width:0}
+.project-detail[hidden]{display:none}
+.project-detail h1{font-size:clamp(30px,4.1vw,56px);line-height:1.15;letter-spacing:-2px;margin:20px 0;overflow-wrap:anywhere;font-weight:500}
+.project-detail h1:focus{outline:none}
+.project-lead{font-size:18px;line-height:1.6;max-width:600px;color:#b4b8aa;margin-bottom:28px}
+.project-links{display:flex;align-items:center;flex-wrap:wrap;gap:15px;padding-bottom:35px;border-bottom:1px solid var(--line);font-size:.9375rem}
+.project-links .primary{background:#d6dcc9;color:#12150e;border-color:#d6dcc9}
+.project-links .primary:hover{background:#eef1e9}
+.deployment-note{color:#777d6c;font-size:.875rem}
+.project-overview{margin-top:32px}
+.project-detail h2{font-family:'DM Sans',sans-serif;font-size:1.125rem;letter-spacing:0;line-height:1.5}
+.project-overview p,.detail-section li{font-size:1rem;line-height:1.9;color:#999e90}
+.project-stack{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.project-stack span{font-size:.875rem;color:#b4bda5;background:#13160f;padding:5px 10px;border:1px solid #303628;border-radius:3px}
+.detail-section{margin-top:32px}
+.detail-section ul{padding-left:18px;margin-top:15px}
+.detail-section li{padding-left:5px;margin-bottom:9px}
+.detail-section li::marker{color:#747e63}
+.project-flow{display:grid;grid-template-columns:1fr 1fr;list-style-position:inside;padding:0;gap:10px;margin-top:18px}
+.project-flow li{padding:14px 16px;border:1px solid var(--line);font-size:.875rem;margin:0;line-height:1.7}
+.project-note{font-size:.875rem;line-height:1.8;color:#828a76;border-left:2px solid #4a543e;padding:2px 0 2px 16px;margin-top:35px}
+.home-project-list{border-top:1px solid var(--line)}
+.home-project-list a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);color:#c4c9ba}
+.home-project-list a:hover{color:#fff;background:#11130f}
+.home-project-list small{font-size:.875rem;color:#7c8370}
+@media(max-width:1000px){.project-layout{grid-template-columns:220px minmax(0,1fr);gap:35px}.project-sidebar{padding-right:20px}.project-navigation a{padding-inline:10px}.project-flow{grid-template-columns:1fr}}
+@media(max-width:700px){.projects-page .header{height:80px}.project-layout{grid-template-columns:1fr;gap:0}.project-sidebar{position:static;min-height:0;border-right:0;border-bottom:1px solid var(--line);padding:28px 0 22px}.home-link{margin-bottom:23px}.project-navigation{display:flex;overflow-x:auto;gap:8px;padding-bottom:9px;scrollbar-width:thin;scrollbar-color:#414b35 #111}.project-navigation a{flex:0 0 auto;padding:12px}.project-navigation a span{font-size:.9375rem}.project-navigation a small{font-size:.875rem}.sidebar-contact{display:none}.project-content{padding-top:30px}.project-detail h1{font-size:34px;letter-spacing:-1.2px}.project-lead{font-size:1.125rem}.project-links .button{padding:11px 14px}.home-project-list a{align-items:start;flex-direction:column;gap:4px}.project-flow{grid-template-columns:1fr}}

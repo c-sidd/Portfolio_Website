@@ -1,47 +1,27 @@
-'use strict';
+const toggle = document.querySelector('#menu-toggle');
+const menu = document.querySelector('#site-menu');
 
-// Element toggle function
-const elementToggleFunc = function (elem) { elem.classList.toggle("active"); }
-
-// Sidebar toggle functionality for mobile
-const sidebar = document.querySelector("[data-sidebar]");
-const sidebarBtn = document.querySelector("[data-sidebar-btn]");
-
-if (sidebarBtn) {
-  sidebarBtn.addEventListener("click", function () { elementToggleFunc(sidebar); });
+function closeMenu(returnFocus = false) {
+  menu.hidden = true;
+  toggle.setAttribute('aria-expanded', 'false');
+  if (returnFocus) toggle.focus();
 }
 
-// Contact form variables
-const form = document.querySelector("[data-form]");
-const formInputs = document.querySelectorAll("[data-form-input]");
-const formBtn = document.querySelector("[data-form-btn]");
-
-// Add event to all form input field
-for (let i = 0; i < formInputs.length; i++) {
-  formInputs[i].addEventListener("input", function () {
-
-    // check form validation
-    if (form.checkValidity()) {
-      formBtn.removeAttribute("disabled");
-    } else {
-      formBtn.setAttribute("disabled", "");
-    }
-
-  });
-}
-
-// Page navigation functionality
-// (Removed SPA navigation logic as this is a Multi-Page Application)
-
-// Add simple fade-in animation on load
-document.addEventListener("DOMContentLoaded", () => {
-  const mainContent = document.querySelector(".content");
-  mainContent.style.opacity = 0;
-  mainContent.style.transform = "translateY(20px)";
-  mainContent.style.transition = "opacity 0.5s ease, transform 0.5s ease";
-
-  setTimeout(() => {
-    mainContent.style.opacity = 1;
-    mainContent.style.transform = "translateY(0)";
-  }, 100);
+toggle.addEventListener('click', () => {
+  const opening = menu.hidden;
+  menu.hidden = !opening;
+  toggle.setAttribute('aria-expanded', String(opening));
 });
+menu.addEventListener('click', event => {
+  if (event.target.closest('a')) closeMenu();
+});
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !menu.hidden) closeMenu(true);
+});
+document.addEventListener('focusin', event => {
+  if (!menu.hidden && !menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+});
+document.querySelector('#year').textContent = new Date().getFullYear();

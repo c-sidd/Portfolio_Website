@@ -1,0 +1,69 @@
+{
+  "name": "Chandrachud Siddharth",
+  "firstName": "Chandrachud",
+  "lastName": "Siddharth",
+  "description": "B.Tech student exploring AI, cloud, books, and ideas. Projects, writing, and things learned along the way.",
+  "siteUrl": "https://chandrachud-website.vercel.app",
+  "hero": {
+    "label": "EXPLORING AI, CLOUD & IDEAS",
+    "interests": [
+      "AI & machine learning",
+      "Cloud",
+      "Reading & writing"
+    ],
+    "description": "Exploring technology. Getting lost in books.\nBuilding things and sharing what I learn along the way.",
+    "location": "Based in India",
+    "availability": "Open to ideas & conversations",
+    "image": "assets/images/chandrachud-portrait.png",
+    "imageAlt": "Chandrachud Siddharth in a softly lit monochrome portrait"
+  },
+  "skills": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "SQL",
+    "FastAPI",
+    "React",
+    "PostgreSQL",
+    "AWS",
+    "Git",
+    "Linux"
+  ],
+  "contact": {
+    "email": "chandrachudsiddharth@gmail.com",
+    "message": "Open to internships, collaborations, and interesting conversations.",
+    "supportUrl": "https://buymeacoffee.com/chandrachud_siddharth",
+    "supportText": "If you’d like to support my writing and future videos:"
+  },
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/chandrachud-siddharth/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/c-sidd"
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@chandrachudsiddharth"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/C_Siddharth_"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/chandrachud_siddharth/"
+    }
+  ],
+  "medium": "https://medium.com/@chandrachudsiddharth",
+  "sections": {
+    "experience": "Learning with others.",
+    "projects": "Projects & experiments.",
+    "projectDescription": "Document intelligence, language models, and cloud applications.",
+    "writing": "Notes along the way.",
+    "writingDescription": "Writing about technology, books, and what I’m learning — right here on my website."
+  },
+  "footer": "Made with curiosity."
+}

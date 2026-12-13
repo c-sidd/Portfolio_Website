@@ -1,0 +1,24 @@
+---
+title: "My new project"
+subtitle: "A short description"
+category: "AI & CLOUD"
+summary: "What this project helps someone do."
+github: "https://github.com/c-sidd/your-repository"
+live: ""
+technologies: ["Python", "FastAPI"]
+order: 6
+draft: true
+---
+
+## Overview
+
+Explain what you built and why.
+
+## What it does
+
+- First feature
+- Second feature
+
+## How it works
+
+Explain the approach. Add screenshots with ![Description](assets/images/my-screenshot.png).

@@ -1,0 +1,12 @@
+---
+title: "Certificate name"
+issuer: "Issuer name"
+symbol: "cert"
+issued: "2026-12-13"
+verification: "https://example.com/verify"
+validation: "YOUR_VALIDATION_NUMBER"
+order: 3
+draft: true
+---
+
+Optional notes. Add an expires field above only if the certificate expires.

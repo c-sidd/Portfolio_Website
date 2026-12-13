@@ -1,0 +1,17 @@
+---
+title: "My new article"
+summary: "A short description for readers."
+category: "Learning"
+date: "2026-12-13"
+draft: true
+---
+
+Write your introduction here.
+
+## What I learned
+
+Use **bold**, *italics*, [links](https://example.com), lists, and code blocks.
+
+```python
+print("Hello")
+```
