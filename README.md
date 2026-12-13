@@ -39,4 +39,11 @@ The build discovers files automatically, sorts posts by date and other entries b
 
 `vercel.json` runs checks and builds the site into `dist/`. Git-based deployment publishes changes on `main`. Deployment protection settings are not changed by this project.
 
+- Live site: https://chandrachud-website.vercel.app
+- Vercel project: `chandrachud-website` in the `chandrachud-siddharth` team.
+- Content editor: https://github.com/c-sidd/Portfolio_Website/tree/main/content
+- The original `chandrachud-personal.vercel.app` address redirects to the Git-connected site.
+
+Edits to `main` trigger Vercel automatically. Local saves require a commit and push before they reach production. Repository drafts are public on GitHub even when excluded from the deployed site.
+
 Tests cover drafts, dates, Markdown safety, invalid metadata, automatic discovery, and output regeneration.
